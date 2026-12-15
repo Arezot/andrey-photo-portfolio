@@ -7,7 +7,7 @@
   <meta name="description" content="Портфолио Андрея Чернявского: портреты, городская фотография и репортаж в Москве и области.">
   <meta property="og:title" content="Андрей Чернявский — фотограф">
   <meta property="og:description" content="Портреты, городские истории и репортажи. Выбранные работы Андрея Чернявского.">
-  <meta property="og:image" content="assets/curated-01.jpg">
+  <meta property="og:image" content="assets/curated-02.jpg">
   <title>Андрей Чернявский — фотограф</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,9 +34,12 @@
         <a class="button" href="#albums">Смотреть работы <span>↓</span></a>
         <div class="hero-note"><span>ИЗБРАННОЕ</span><span>Портреты · Город · Репортаж</span></div>
       </div>
-      <div class="hero-image">
-        <img src="assets/curated-01.jpg" alt="Портрет девушки в городском переходе" fetchpriority="high">
-        <div class="image-label"><span>01 / 24</span> Тихий свет</div>
+      <div class="hero-image" id="hero-carousel" role="region" aria-roledescription="карусель" aria-label="Избранные портреты" tabindex="0">
+        <img id="hero-slide" src="assets/curated-02.jpg" alt="Портрет девушки в книжном магазине" fetchpriority="high" draggable="false">
+        <div class="image-label"><span id="hero-caption-index">01 / 04</span><span id="hero-caption">В книжном</span></div>
+        <button class="hero-arrow hero-arrow-prev" type="button" aria-label="Предыдущий портрет">‹</button>
+        <button class="hero-arrow hero-arrow-next" type="button" aria-label="Следующий портрет">›</button>
+        <div class="hero-pagination" role="group" aria-label="Выбрать портрет"></div>
       </div>
       <div class="hero-index">SELECTED WORKS / 2026</div>
     </section>
